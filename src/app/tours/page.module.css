@@ -1,0 +1,153 @@
+.toursPage {
+  min-height: 100vh;
+}
+
+.headerHero {
+  background-color: var(--color-bg-dark);
+  padding: 10rem 0 6rem;
+  text-align: center;
+  color: var(--color-text-light);
+  border-bottom: 4px solid var(--color-primary);
+}
+
+.pageTitle {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+}
+
+.pageSubtitle {
+  font-size: 1.25rem;
+  color: #cbd5e0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.toursWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.tourCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 128, 128, 0.1);
+}
+
+.tourCardReverse {
+  grid-template-columns: 1fr 1fr;
+}
+
+.tourImageContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+}
+
+.tourImage {
+  object-fit: cover;
+}
+
+.tourContent {
+  padding: 3rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tourTitle {
+  font-size: 2.25rem;
+  color: var(--color-bg-dark);
+  margin-bottom: 1.5rem;
+}
+
+.tourMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.metaBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--color-bg-dark);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.tourDescription {
+  color: #4a5568;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+.inclusionsBox {
+  background: var(--color-bg-light);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--color-primary);
+}
+
+.inclusionList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.inclusionList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: #2d3748;
+}
+
+.customItinerary {
+  background-color: #ffffff;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+@media (min-width: 993px) {
+  .tourCardReverse .tourImageContainer {
+    order: 2;
+  }
+  .tourCardReverse .tourContent {
+    order: 1;
+  }
+}
+
+@media (max-width: 992px) {
+  .tourCard {
+    grid-template-columns: 1fr;
+  }
+  
+  .tourCardReverse {
+    grid-template-columns: 1fr;
+  }
+  
+  .tourImageContainer {
+    min-height: 350px;
+  }
+  
+  .tourContent {
+    padding: 2.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .inclusionList {
+    grid-template-columns: 1fr;
+  }
+}

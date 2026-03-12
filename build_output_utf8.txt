@@ -1,0 +1,142 @@
+﻿
+> luxeway-app@0.1.0 build
+> next build
+
+  Γû▓ Next.js 14.2.35
+
+   Creating an optimized production build ...
+node.exe : Failed to 
+compile.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : 
+NotSpecified    : 
+(Failed to compil    
+e.:String) [], Remo    
+teException
+    + 
+FullyQualifiedErr    
+orId : NativeComman    
+dError
+ 
+
+./src/app/contact/page.
+tsx
+Error: 
+  [31mx[0m You are 
+attempting to export 
+"metadata" from a 
+component marked with 
+"use client", which is 
+disallowed. Either 
+remove the export, or 
+the "use client" 
+directive. Read more: 
+https://nextjs.org/
+  [31m|[0m docs/getti
+ng-started/react-essent
+ials#the-use-client-dir
+ective
+  [31m|[0m 
+  [31m|[0m 
+    ,-[[36;1;4mC:\Auto
+mation\ANTIGRAVITY PROJ
+ECTS\SYAH\src\app\conta
+ct\page.tsx[0m:4:1]
+ [2m 4[0m | import 
+styles from 
+"./page.module.css";
+ [2m 5[0m | import 
+sharedStyles from 
+"../page.module.css";
+ [2m 6[0m | 
+ [2m 7[0m | export 
+const metadata = {
+    : [31;1m          
+   ^^^^^^^^[0m
+ [2m 8[0m |   title: 
+"Contact Us | LuxeWay 
+Malaysia",
+ [2m 9[0m |   
+description: "Get in 
+touch with LuxeWay's 
+travel concierge to 
+book your premium KLIA 
+transfer, bespoke city 
+tours, and corporate 
+transportation.",
+ [2m10[0m | };
+    `----
+
+Import trace for 
+requested module:
+./src/app/contact/page.
+tsx
+
+./src/app/transfers/pag
+e.tsx
+Error: 
+  [31mx[0m You are 
+attempting to export 
+"metadata" from a 
+component marked with 
+"use client", which is 
+disallowed. Either 
+remove the export, or 
+the "use client" 
+directive. Read more: 
+https://nextjs.org/
+  [31m|[0m docs/getti
+ng-started/react-essent
+ials#the-use-client-dir
+ective
+  [31m|[0m 
+  [31m|[0m 
+    ,-[[36;1;4mC:\Auto
+mation\ANTIGRAVITY PROJ
+ECTS\SYAH\src\app\trans
+fers\page.tsx[0m:5:1]
+ [2m 5[0m | import 
+styles from 
+"./page.module.css";
+ [2m 6[0m | import 
+sharedStyles from 
+"../page.module.css";
+ [2m 7[0m | 
+ [2m 8[0m | export 
+const metadata = {
+    : [31;1m          
+   ^^^^^^^^[0m
+ [2m 9[0m |   title: 
+"Airport Transfers | 
+LuxeWay Malaysia",
+ [2m10[0m |   
+description: "Book 
+premium airport 
+transfers to and from 
+KLIA, KLIA2, and 
+Subang Airport. Travel 
+in style with our 
+Toyota Vellfire and 
+Mercedes S-Class 
+fleet.",
+ [2m11[0m | };
+    `----
+
+Import trace for 
+requested module:
+./src/app/transfers/pag
+e.tsx
+
+
+> Build failed because 
+of webpack errors
